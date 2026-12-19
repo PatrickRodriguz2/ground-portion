@@ -45,7 +45,8 @@
   <p>No personal information. Ride Ready does not ask for your name, email address or any other personal detail, and it contains no advertising and no tracking technologies.</p>
 
   <h2>Anonymous usage statistics</h2>
-  <p>To see which parts of the app are used, the app sends a small number of anonymous events to TelemetryDeck, a privacy-focused analytics service that stores its data in the European Union. An event is a short label such as "mock oral finished", "session finished" or "purchase completed", together with the app version, the kind of device (iPhone, iPad or Mac), the country and licence chosen (Transport Canada or FAA, PPL or CPL), the language setting, and for a finished session a score band (for example 60 to 79%) and how many questions were answered.</p>
+  <p>To see which parts of the app are used, the app sends a small number of anonymous events to TelemetryDeck, a privacy-focused analytics service that stores its data in the European Union. An event is a short label such as "app opened", "session finished", "mock oral finished", "reminders switched on", "rating requested" or "purchase completed". Every event carries the app version and build, the kind of device (iPhone, iPad or Mac), the country chosen (Transport Canada or FAA), the device's language and region setting (for example en-CA), whether the copy came from the App Store or is a test version, a random identifier that lasts for one launch of the app, and a fixed label saying the app is free.</p>
+  <p>Some events add a little more. A finished session adds the licence (PPL or CPL) or that it was a Find it run, how many questions were answered, a score band (for example 60 to 79%; no band when only one question was answered) and whether it was the first session. A mock oral adds the licence when it starts. When it finishes it adds the licence, how many questions were marked, the same score band, and whether it would have passed (only when five or more questions were marked, so that the marks themselves cannot be worked out). The list of other apps, in Settings or on the first page, adds where it was shown when it comes on screen, and which app when one is opened. A rating request adds what led to it. The optional purchase sends an event when it is started, completed, cancelled, left pending or fails, and adds nothing to it.</p>
   <p>Events never contain your name, email address, Apple Account, payment details, questions, answers, aeroplane details, flight test date or exact marks. Each install is counted with a random identifier created on the device; it is hashed before it leaves the device, is not linked to you or your Apple Account, and is not used to track you across other apps or websites. TelemetryDeck does not store IP addresses.</p>
   <p>You can turn this off at any time in Settings, "Share anonymous usage statistics". Once it is off, the app records and sends no further events.</p>
 
@@ -89,7 +90,7 @@
 
   <footer>
     <p>On the web: <a href="https://aviationwrittenexam.com/apps/ride-ready/?utm_source=github-pages&amp;utm_campaign=support-rideready">Ride Ready flight test oral prep</a></p>
-    <p>Effective 6 November 2026, updated 21 November 2026 (anonymous usage statistics, optional purchase) · Ride Ready is independent work. It is not affiliated with, endorsed by, or a publication of Transport Canada.</p>
+    <p>Effective 6 November 2026, updated 19 December 2026 (a fuller list of what each anonymous event holds) · Ride Ready is independent work. It is not affiliated with, endorsed by, or a publication of Transport Canada.</p>
   </footer>
 
 </main>
